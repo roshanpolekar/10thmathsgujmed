@@ -1,0 +1,982 @@
+{
+  "chapters": {
+    "1": 9,
+    "2": 9,
+    "3": 9,
+    "4": 9,
+    "5": 9,
+    "6": 9,
+    "7": 10,
+    "8": 10,
+    "9": 10,
+    "10": 10,
+    "11": 10,
+    "12": 10,
+    "13": 10,
+    "14": 10
+  },
+  "exercises": [
+    {
+      "page": 16,
+      "exercise": "1.1\n1."
+    },
+    {
+      "page": 19,
+      "exercise": "1.2\n\n1."
+    },
+    {
+      "page": 26,
+      "exercise": "2.1\n1."
+    },
+    {
+      "page": 30,
+      "exercise": "2.2\n1."
+    },
+    {
+      "page": 36,
+      "exercise": "3.1\n\n1."
+    },
+    {
+      "page": 39,
+      "exercise": "3.2\n\n1."
+    },
+    {
+      "page": 42,
+      "exercise": "3.3\n1."
+    },
+    {
+      "page": 47,
+      "exercise": "4.1\n1."
+    },
+    {
+      "page": 49,
+      "exercise": "4.2\n1."
+    },
+    {
+      "page": 51,
+      "exercise": "4.3\n1."
+    },
+    {
+      "page": 55,
+      "exercise": ""
+    },
+    {
+      "page": 58,
+      "exercise": "5.1\n1."
+    },
+    {
+      "page": 64,
+      "exercise": "5.2\n\n1."
+    },
+    {
+      "page": 70,
+      "exercise": "5.3\n\n1."
+    },
+    {
+      "page": 72,
+      "exercise": "5.4"
+    },
+    {
+      "page": 72,
+      "exercise": ""
+    },
+    {
+      "page": 75,
+      "exercise": ""
+    },
+    {
+      "page": 78,
+      "exercise": "6.1\n1."
+    },
+    {
+      "page": 83,
+      "exercise": "6.2\n1."
+    },
+    {
+      "page": 93,
+      "exercise": "6.3\n\n1."
+    },
+    {
+      "page": 101,
+      "exercise": "7.1\n\n1."
+    },
+    {
+      "page": 106,
+      "exercise": "7.2\n\n1."
+    },
+    {
+      "page": 115,
+      "exercise": "8.1\n1."
+    },
+    {
+      "page": 121,
+      "exercise": "8.2"
+    },
+    {
+      "page": 125,
+      "exercise": "8.3\n\n1."
+    },
+    {
+      "page": 134,
+      "exercise": "9.1\n\n1."
+    },
+    {
+      "page": 140,
+      "exercise": "10.1\n\n1."
+    },
+    {
+      "page": 144,
+      "exercise": "10.2"
+    },
+    {
+      "page": 149,
+      "exercise": "11.1"
+    },
+    {
+      "page": 156,
+      "exercise": "12.1"
+    },
+    {
+      "page": 159,
+      "exercise": "12.2"
+    },
+    {
+      "page": 170,
+      "exercise": "13.1\n1."
+    },
+    {
+      "page": 174,
+      "exercise": "13.2\n\n1."
+    },
+    {
+      "page": 184,
+      "exercise": "13.3\n1."
+    },
+    {
+      "page": 197,
+      "exercise": "14.1\n\n1."
+    },
+    {
+      "page": 205,
+      "exercise": "A 1.1\n1."
+    },
+    {
+      "page": 206,
+      "exercise": "A 1.2\n1."
+    },
+    {
+      "page": 211,
+      "exercise": "A 1.3"
+    },
+    {
+      "page": 213,
+      "exercise": "A 1.4\n\n1."
+    },
+    {
+      "page": 214,
+      "exercise": ""
+    },
+    {
+      "page": 216,
+      "exercise": "A 1.5\n\n1."
+    },
+    {
+      "page": 220,
+      "exercise": "A 1.6\n1."
+    },
+    {
+      "page": 225,
+      "exercise": "A 2.1\n1."
+    },
+    {
+      "page": 229,
+      "exercise": "A 2.2"
+    },
+    {
+      "page": 230,
+      "exercise": "A 2.3\n1."
+    },
+    {
+      "page": 231,
+      "exercise": "1.1\n\n1."
+    },
+    {
+      "page": 231,
+      "exercise": "2.1\n\n1."
+    },
+    {
+      "page": 231,
+      "exercise": "2.2\n\n1."
+    },
+    {
+      "page": 232,
+      "exercise": "3.1"
+    },
+    {
+      "page": 232,
+      "exercise": "3.2"
+    },
+    {
+      "page": 233,
+      "exercise": "3.3\n\n1."
+    },
+    {
+      "page": 233,
+      "exercise": "4.1\n\n1."
+    },
+    {
+      "page": 233,
+      "exercise": "4.2\n\n1."
+    },
+    {
+      "page": 233,
+      "exercise": "4.3\n\n1."
+    },
+    {
+      "page": 234,
+      "exercise": "5.1\n1."
+    },
+    {
+      "page": 234,
+      "exercise": "5.2\n1."
+    },
+    {
+      "page": 234,
+      "exercise": "5.3\n1."
+    },
+    {
+      "page": 235,
+      "exercise": "5.4"
+    },
+    {
+      "page": 235,
+      "exercise": "6.1\n1."
+    },
+    {
+      "page": 235,
+      "exercise": "6.2\n1."
+    },
+    {
+      "page": 236,
+      "exercise": "6.3\n\n1."
+    },
+    {
+      "page": 236,
+      "exercise": "7.1\n\n1."
+    },
+    {
+      "page": 236,
+      "exercise": "7.2\n\n1."
+    },
+    {
+      "page": 236,
+      "exercise": "8.1\n\n1."
+    },
+    {
+      "page": 236,
+      "exercise": "8.2\n\n1."
+    },
+    {
+      "page": 237,
+      "exercise": "8.3\n1."
+    },
+    {
+      "page": 237,
+      "exercise": "9.1\n1. 10"
+    },
+    {
+      "page": 237,
+      "exercise": "10.1\n1."
+    },
+    {
+      "page": 237,
+      "exercise": "10.2\n1. A\n2. B\n3. A\n6. 3"
+    },
+    {
+      "page": 237,
+      "exercise": "11.1\n1."
+    },
+    {
+      "page": 238,
+      "exercise": "12.1\n1. 160"
+    },
+    {
+      "page": 238,
+      "exercise": "12.2\n1."
+    },
+    {
+      "page": 238,
+      "exercise": "13.1\n1. 8.1"
+    },
+    {
+      "page": 238,
+      "exercise": "13.2\n1."
+    },
+    {
+      "page": 239,
+      "exercise": "13.3\n1."
+    },
+    {
+      "page": 239,
+      "exercise": "14.1\n1."
+    },
+    {
+      "page": 240,
+      "exercise": "A 1.1\n\n1."
+    },
+    {
+      "page": 240,
+      "exercise": "A 1.2\n\n1. A"
+    },
+    {
+      "page": 240,
+      "exercise": "A 1.3\n\n1."
+    },
+    {
+      "page": 240,
+      "exercise": "A 1.4\n\n1."
+    },
+    {
+      "page": 240,
+      "exercise": ""
+    },
+    {
+      "page": 241,
+      "exercise": "A 1.5\n\n1."
+    },
+    {
+      "page": 241,
+      "exercise": "A 1.6\n\n1."
+    },
+    {
+      "page": 241,
+      "exercise": "A 2.2\n\n1."
+    },
+    {
+      "page": 241,
+      "exercise": "A 2.3\n\n1."
+    }
+  ],
+  "examples": [
+    {
+      "page": 15,
+      "example": "1"
+    },
+    {
+      "page": 15,
+      "example": "2"
+    },
+    {
+      "page": 15,
+      "example": "3"
+    },
+    {
+      "page": 15,
+      "example": "4"
+    },
+    {
+      "page": 18,
+      "example": "5"
+    },
+    {
+      "page": 18,
+      "example": "6"
+    },
+    {
+      "page": 19,
+      "example": "7"
+    },
+    {
+      "page": 19,
+      "example": "4"
+    },
+    {
+      "page": 25,
+      "example": "1"
+    },
+    {
+      "page": 28,
+      "example": "2"
+    },
+    {
+      "page": 28,
+      "example": "3"
+    },
+    {
+      "page": 29,
+      "example": "4"
+    },
+    {
+      "page": 29,
+      "example": "5"
+    },
+    {
+      "page": 34,
+      "example": "1"
+    },
+    {
+      "page": 35,
+      "example": "2"
+    },
+    {
+      "page": 35,
+      "example": "3"
+    },
+    {
+      "page": 37,
+      "example": "4"
+    },
+    {
+      "page": 38,
+      "example": "6"
+    },
+    {
+      "page": 38,
+      "example": "7"
+    },
+    {
+      "page": 38,
+      "example": "5"
+    },
+    {
+      "page": 38,
+      "example": "6"
+    },
+    {
+      "page": 39,
+      "example": "7"
+    },
+    {
+      "page": 40,
+      "example": "8"
+    },
+    {
+      "page": 41,
+      "example": "9"
+    },
+    {
+      "page": 41,
+      "example": "10"
+    },
+    {
+      "page": 45,
+      "example": "1"
+    },
+    {
+      "page": 46,
+      "example": "2"
+    },
+    {
+      "page": 48,
+      "example": "3"
+    },
+    {
+      "page": 48,
+      "example": "4"
+    },
+    {
+      "page": 49,
+      "example": "5"
+    },
+    {
+      "page": 49,
+      "example": "6"
+    },
+    {
+      "page": 50,
+      "example": "7"
+    },
+    {
+      "page": 50,
+      "example": "8"
+    },
+    {
+      "page": 51,
+      "example": "9"
+    },
+    {
+      "page": 57,
+      "example": "1"
+    },
+    {
+      "page": 57,
+      "example": "2"
+    },
+    {
+      "page": 60,
+      "example": "3"
+    },
+    {
+      "page": 61,
+      "example": "4"
+    },
+    {
+      "page": 61,
+      "example": "5"
+    },
+    {
+      "page": 61,
+      "example": "6"
+    },
+    {
+      "page": 62,
+      "example": "7"
+    },
+    {
+      "page": 62,
+      "example": "8"
+    },
+    {
+      "page": 63,
+      "example": "9"
+    },
+    {
+      "page": 63,
+      "example": "10"
+    },
+    {
+      "page": 67,
+      "example": "11"
+    },
+    {
+      "page": 67,
+      "example": "12"
+    },
+    {
+      "page": 68,
+      "example": "13"
+    },
+    {
+      "page": 68,
+      "example": "14"
+    },
+    {
+      "page": 69,
+      "example": "15"
+    },
+    {
+      "page": 69,
+      "example": "16"
+    },
+    {
+      "page": 82,
+      "example": "1"
+    },
+    {
+      "page": 82,
+      "example": "2"
+    },
+    {
+      "page": 83,
+      "example": "3"
+    },
+    {
+      "page": 89,
+      "example": "4"
+    },
+    {
+      "page": 90,
+      "example": "5"
+    },
+    {
+      "page": 90,
+      "example": "6"
+    },
+    {
+      "page": 91,
+      "example": "7"
+    },
+    {
+      "page": 91,
+      "example": "8"
+    },
+    {
+      "page": 99,
+      "example": "1"
+    },
+    {
+      "page": 99,
+      "example": "2"
+    },
+    {
+      "page": 100,
+      "example": "2"
+    },
+    {
+      "page": 100,
+      "example": "3"
+    },
+    {
+      "page": 100,
+      "example": "4"
+    },
+    {
+      "page": 101,
+      "example": "5"
+    },
+    {
+      "page": 103,
+      "example": "6"
+    },
+    {
+      "page": 104,
+      "example": "7"
+    },
+    {
+      "page": 105,
+      "example": "8"
+    },
+    {
+      "page": 105,
+      "example": "9"
+    },
+    {
+      "page": 105,
+      "example": "10"
+    },
+    {
+      "page": 113,
+      "example": "1"
+    },
+    {
+      "page": 113,
+      "example": "2"
+    },
+    {
+      "page": 114,
+      "example": "3"
+    },
+    {
+      "page": 115,
+      "example": "4"
+    },
+    {
+      "page": 115,
+      "example": "5"
+    },
+    {
+      "page": 120,
+      "example": "6"
+    },
+    {
+      "page": 120,
+      "example": "7"
+    },
+    {
+      "page": 121,
+      "example": "8"
+    },
+    {
+      "page": 123,
+      "example": "9"
+    },
+    {
+      "page": 123,
+      "example": "10"
+    },
+    {
+      "page": 124,
+      "example": "11"
+    },
+    {
+      "page": 124,
+      "example": "12"
+    },
+    {
+      "page": 129,
+      "example": "1"
+    },
+    {
+      "page": 129,
+      "example": "2"
+    },
+    {
+      "page": 130,
+      "example": "3"
+    },
+    {
+      "page": 131,
+      "example": "4"
+    },
+    {
+      "page": 131,
+      "example": "5"
+    },
+    {
+      "page": 132,
+      "example": "6"
+    },
+    {
+      "page": 133,
+      "example": "7"
+    },
+    {
+      "page": 143,
+      "example": "3"
+    },
+    {
+      "page": 147,
+      "example": "1"
+    },
+    {
+      "page": 148,
+      "example": "2"
+    },
+    {
+      "page": 153,
+      "example": "1"
+    },
+    {
+      "page": 154,
+      "example": "2"
+    },
+    {
+      "page": 155,
+      "example": "3"
+    },
+    {
+      "page": 156,
+      "example": "4"
+    },
+    {
+      "page": 157,
+      "example": "5"
+    },
+    {
+      "page": 158,
+      "example": "6"
+    },
+    {
+      "page": 158,
+      "example": "7"
+    },
+    {
+      "page": 162,
+      "example": "1"
+    },
+    {
+      "page": 163,
+      "example": "1"
+    },
+    {
+      "page": 163,
+      "example": "1"
+    },
+    {
+      "page": 167,
+      "example": "2"
+    },
+    {
+      "page": 169,
+      "example": "3"
+    },
+    {
+      "page": 172,
+      "example": "4"
+    },
+    {
+      "page": 172,
+      "example": "5"
+    },
+    {
+      "page": 173,
+      "example": "6"
+    },
+    {
+      "page": 173,
+      "example": "1"
+    },
+    {
+      "page": 173,
+      "example": "1"
+    },
+    {
+      "page": 173,
+      "example": "1"
+    },
+    {
+      "page": 174,
+      "example": "6"
+    },
+    {
+      "page": 181,
+      "example": "7"
+    },
+    {
+      "page": 182,
+      "example": "8"
+    },
+    {
+      "page": 190,
+      "example": "1"
+    },
+    {
+      "page": 190,
+      "example": "2"
+    },
+    {
+      "page": 191,
+      "example": "1"
+    },
+    {
+      "page": 191,
+      "example": "2"
+    },
+    {
+      "page": 191,
+      "example": "1"
+    },
+    {
+      "page": 191,
+      "example": "2"
+    },
+    {
+      "page": 191,
+      "example": "3"
+    },
+    {
+      "page": 191,
+      "example": "1"
+    },
+    {
+      "page": 191,
+      "example": "3"
+    },
+    {
+      "page": 193,
+      "example": "4"
+    },
+    {
+      "page": 193,
+      "example": "5"
+    },
+    {
+      "page": 193,
+      "example": "6"
+    },
+    {
+      "page": 194,
+      "example": "7"
+    },
+    {
+      "page": 194,
+      "example": "8"
+    },
+    {
+      "page": 194,
+      "example": "9"
+    },
+    {
+      "page": 195,
+      "example": "10"
+    },
+    {
+      "page": 195,
+      "example": "10"
+    },
+    {
+      "page": 196,
+      "example": "11"
+    },
+    {
+      "page": 196,
+      "example": "12"
+    },
+    {
+      "page": 196,
+      "example": "13"
+    },
+    {
+      "page": 200,
+      "example": "13"
+    },
+    {
+      "page": 203,
+      "example": "1"
+    },
+    {
+      "page": 203,
+      "example": "2"
+    },
+    {
+      "page": 204,
+      "example": "3"
+    },
+    {
+      "page": 204,
+      "example": "4"
+    },
+    {
+      "page": 205,
+      "example": "5"
+    },
+    {
+      "page": 205,
+      "example": "6"
+    },
+    {
+      "page": 206,
+      "example": "7"
+    },
+    {
+      "page": 206,
+      "example": "8"
+    },
+    {
+      "page": 206,
+      "example": "9"
+    },
+    {
+      "page": 206,
+      "example": "9"
+    },
+    {
+      "page": 209,
+      "example": "10"
+    },
+    {
+      "page": 209,
+      "example": "11"
+    },
+    {
+      "page": 211,
+      "example": "11"
+    },
+    {
+      "page": 213,
+      "example": "12"
+    },
+    {
+      "page": 215,
+      "example": "13"
+    },
+    {
+      "page": 216,
+      "example": "14"
+    },
+    {
+      "page": 218,
+      "example": "15"
+    },
+    {
+      "page": 218,
+      "example": "15"
+    },
+    {
+      "page": 218,
+      "example": "11"
+    },
+    {
+      "page": 226,
+      "example": "1"
+    },
+    {
+      "page": 227,
+      "example": "2"
+    },
+    {
+      "page": 241,
+      "example": "1"
+    }
+  ]
+}
